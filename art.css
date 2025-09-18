@@ -1,0 +1,16 @@
+body {
+    background-color: red;
+    class="content"
+}
+
+h1 {
+    color: maroon;
+    text-align: center;
+    padding: 2em
+    border-radius: 10px
+}
+
+p {
+    font-family: sans-serif
+    color: black
+}
